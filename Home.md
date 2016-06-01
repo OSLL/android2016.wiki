@@ -1,4 +1,4 @@
-  * https://github.com/OSLL/android2016-p
+  * Репозитарий для решений: https://github.com/OSLL/android2016-p
 
 ### 01/06/2016
 
