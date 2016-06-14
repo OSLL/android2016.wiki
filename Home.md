@@ -2,7 +2,7 @@
   * [Табличка со статусом](https://docs.google.com/spreadsheets/d/1N6MLtCO0Z5MmlOVImSX2K94Y7gthCcBdet6LOa884ko/edit?usp=sharing)
   * [Выбор мастер-классов](http://goo.gl/forms/nyTvQ9RVIDWMQM9s2)
 
-### 01/06/2016
+### 01/06/2016, 14/06/2016
 
 1. регистрация: android2016@osll.ru
   * Фамилия, имя
